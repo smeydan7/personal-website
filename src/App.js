@@ -78,11 +78,11 @@ export default function App() {
       <Section>
         <div className="textBlock tight">
           <p>
-          * Currently building networking infrastructure in Santa Clara at Nexthop AI<br/ >
-          * Computer Science alumni from the University of Waterloo<br/ >
-          * I've worked across the stack, from low-level systems for AI accelerators at Tenstorrent, <br/ >
-          high-scale payment systems at Payments Canada, to full-stack applications at Teranet<br/ >
-          * I enjoy working at any layer, as long as the problem is challenging and impactful
+          Computer Science alumni from the University of Waterloo, graduated in December 2026. 
+          Currently working as a Member of Technical Staff at Nexthop AI, building networking infrastructure.
+          I've worked across the stack, from low-level systems for AI accelerators at Tenstorrent, 
+          high-scale payment systems at Payments Canada, to full-stack applications at Teranet. 
+          I'm happy working at any layer, as long as the problem is challenging and impactful.
           </p>
         </div>
       </Section>
